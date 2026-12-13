@@ -1,0 +1,13 @@
+let a = 1;
+let b = 2;
+let c = 0;
+c = 5;
+print a;
+{
+    let t = 3;
+}
+fn f(p) {
+    let q = 1;
+    return p;
+}
+f(a);

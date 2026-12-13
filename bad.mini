@@ -1,0 +1,16 @@
+fn add(a, b) {
+    return a + b;
+}
+let x = 5;
+let x = 6;
+let s = "hi";
+y = x + 1;
+let z = s * 2;
+if (x) {
+    print(undefinedVar);
+}
+add(1);
+x(3);
+return 1;
+let f = 1.5;
+x = f;

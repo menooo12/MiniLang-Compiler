@@ -1,0 +1,2 @@
+// Float operands for % must be rejected
+print 7.5 % 2;

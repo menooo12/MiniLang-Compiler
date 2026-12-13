@@ -1,0 +1,43 @@
+// Comprehensive test for all new MiniLang features
+
+// Float token
+print 1.5;
+
+// Modulo
+print 17 % 5;
+print 10 % 4 * 2;
+
+// Power: right-associative
+print 2 ** 3 ** 2;
+
+// Compound assignments
+let x = 1;
+x += 2; print x;
+x -= 1; print x;
+x *= 3; print x;
+x /= 2; print x;
+
+// Ternary
+print x > 2 ? 10 : 20;
+print false ? 1 : false ? 2 : 3;
+
+// For loop (desugars to Block([Let, While]))
+for (let i = 0; i < 3; i += 1) {
+    print i;
+}
+
+// Do-while
+let j = 0;
+do {
+    print j;
+    j += 1;
+} while (j < 2);
+
+// Break and continue
+let k = 0;
+while (true) {
+    k += 1;
+    if (k == 2) { continue; }
+    if (k > 4) { break; }
+    print k;
+}

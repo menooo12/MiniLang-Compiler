@@ -1,0 +1,7 @@
+// Optimizer demo: everything here can be simplified
+let a = 2 + 3 * 4;
+let b = a;
+print b;
+let unused = 99;
+if (true) { print 1; } else { print 2; }
+while (false) { print 3; }

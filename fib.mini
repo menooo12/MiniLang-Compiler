@@ -1,0 +1,20 @@
+// MiniLang sample: print the first Fibonacci numbers
+fn fib(n) {
+    let a = 0;
+    let b = 1;
+    let i = 0;
+    while (i < n) {
+        print(a);
+        let next = a + b;
+        a = b;
+        b = next;
+        i = i + 1;
+    }
+    return a;
+}
+
+let limit = 10;
+if (limit >= 1 && limit != 100) {
+    print("starting");
+}
+fib(limit);
